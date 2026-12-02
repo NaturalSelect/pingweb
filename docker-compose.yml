@@ -1,6 +1,6 @@
 services:
   pingweb:
-    image: ${PINGWEB_IMAGE:-ghcr.io/nature/pingweb:latest}
+    image: ghcr.io/naturalselect/pingweb:latest
     pull_policy: always
     ports:
       - "8080:8080"
